@@ -1,5 +1,79 @@
 {
   "6001": {
+    "team_name": "Marumo Gallants",
+    "matches": [
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "Marumo Gallants"
+          },
+          "away": {
+            "id": null,
+            "name": "Chippa United"
+          }
+        },
+        "goals": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "Marumo Gallants"
+          },
+          "away": {
+            "id": null,
+            "name": "Richards Bay"
+          }
+        },
+        "goals": {
+          "home": 0,
+          "away": 1
+        }
+      }
+    ]
+  },
+  "6002": {
+    "team_name": "Chippa United",
+    "matches": [
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "Marumo Gallants"
+          },
+          "away": {
+            "id": null,
+            "name": "Chippa United"
+          }
+        },
+        "goals": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "Chippa United"
+          },
+          "away": {
+            "id": null,
+            "name": "Kaizer Chiefs"
+          }
+        },
+        "goals": {
+          "home": 1,
+          "away": 0
+        }
+      }
+    ]
+  },
+  "6003": {
     "team_name": "Sekhukhune United",
     "matches": [
       {
@@ -20,7 +94,7 @@
       }
     ]
   },
-  "6002": {
+  "6004": {
     "team_name": "Siwelele",
     "matches": [
       {
@@ -41,28 +115,7 @@
       }
     ]
   },
-  "6003": {
-    "team_name": "Marumo Gallants",
-    "matches": [
-      {
-        "teams": {
-          "home": {
-            "id": null,
-            "name": "Marumo Gallants"
-          },
-          "away": {
-            "id": null,
-            "name": "Richards Bay"
-          }
-        },
-        "goals": {
-          "home": 0,
-          "away": 1
-        }
-      }
-    ]
-  },
-  "6004": {
+  "6005": {
     "team_name": "Richards Bay",
     "matches": [
       {
@@ -83,7 +136,7 @@
       }
     ]
   },
-  "6005": {
+  "6006": {
     "team_name": "Kruger United",
     "matches": [
       {
@@ -104,7 +157,7 @@
       }
     ]
   },
-  "6006": {
+  "6007": {
     "team_name": "Mamelodi Sundowns",
     "matches": [
       {
@@ -121,27 +174,6 @@
         "goals": {
           "home": 1,
           "away": 5
-        }
-      }
-    ]
-  },
-  "6007": {
-    "team_name": "Chippa United",
-    "matches": [
-      {
-        "teams": {
-          "home": {
-            "id": null,
-            "name": "Chippa United"
-          },
-          "away": {
-            "id": null,
-            "name": "Kaizer Chiefs"
-          }
-        },
-        "goals": {
-          "home": 1,
-          "away": 0
         }
       }
     ]
@@ -205,48 +237,6 @@
         "goals": {
           "home": 1,
           "away": 0
-        }
-      }
-    ]
-  },
-  "6011": {
-    "team_name": "Durban City",
-    "matches": [
-      {
-        "teams": {
-          "home": {
-            "id": null,
-            "name": "Durban City"
-          },
-          "away": {
-            "id": null,
-            "name": "Polokwane City"
-          }
-        },
-        "goals": {
-          "home": 3,
-          "away": 1
-        }
-      }
-    ]
-  },
-  "6012": {
-    "team_name": "Polokwane City",
-    "matches": [
-      {
-        "teams": {
-          "home": {
-            "id": null,
-            "name": "Durban City"
-          },
-          "away": {
-            "id": null,
-            "name": "Polokwane City"
-          }
-        },
-        "goals": {
-          "home": 3,
-          "away": 1
         }
       }
     ]
