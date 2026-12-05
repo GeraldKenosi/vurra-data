@@ -154,6 +154,22 @@
           "home": 1,
           "away": 5
         }
+      },
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "Golden Arrows"
+          },
+          "away": {
+            "id": null,
+            "name": "Kruger United"
+          }
+        },
+        "goals": {
+          "home": 3,
+          "away": 0
+        }
       }
     ]
   },
@@ -196,6 +212,22 @@
           "home": 1,
           "away": 0
         }
+      },
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "Milford FC"
+          },
+          "away": {
+            "id": null,
+            "name": "Kaizer Chiefs"
+          }
+        },
+        "goals": {
+          "home": 1,
+          "away": 2
+        }
       }
     ]
   },
@@ -237,6 +269,48 @@
         "goals": {
           "home": 1,
           "away": 0
+        }
+      }
+    ]
+  },
+  "6011": {
+    "team_name": "Golden Arrows",
+    "matches": [
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "Golden Arrows"
+          },
+          "away": {
+            "id": null,
+            "name": "Kruger United"
+          }
+        },
+        "goals": {
+          "home": 3,
+          "away": 0
+        }
+      }
+    ]
+  },
+  "6012": {
+    "team_name": "Milford FC",
+    "matches": [
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "Milford FC"
+          },
+          "away": {
+            "id": null,
+            "name": "Kaizer Chiefs"
+          }
+        },
+        "goals": {
+          "home": 1,
+          "away": 2
         }
       }
     ]
