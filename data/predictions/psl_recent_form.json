@@ -245,5 +245,47 @@
         }
       }
     ]
+  },
+  "6012": {
+    "team_name": "TS Galaxy",
+    "matches": [
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "TS Galaxy"
+          },
+          "away": {
+            "id": null,
+            "name": "Richards Bay"
+          }
+        },
+        "goals": {
+          "home": 1,
+          "away": 1
+        }
+      }
+    ]
+  },
+  "6013": {
+    "team_name": "Richards Bay",
+    "matches": [
+      {
+        "teams": {
+          "home": {
+            "id": null,
+            "name": "TS Galaxy"
+          },
+          "away": {
+            "id": null,
+            "name": "Richards Bay"
+          }
+        },
+        "goals": {
+          "home": 1,
+          "away": 1
+        }
+      }
+    ]
   }
 }
